@@ -9,12 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-First two inputs are connected to SR flip flop.
-Last 3 are added
+Explain how your project works
 
 ## How to test
 
-Set in 0, reset 0
+Explain how to use your project
 
 ## External hardware
 
