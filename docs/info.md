@@ -8,13 +8,11 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
-
-Explain how your project works
+Input three 8-bit numbers A, B, C sequentially at consecutive positive clock edges.
+Upon the fourth positive clock edge, the result out=(A+B)*C is provided.
 
 ## How to test
-
-Explain how to use your project
+Insert 3 numbers, check result.
 
 ## External hardware
-
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None
